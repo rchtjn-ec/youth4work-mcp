@@ -1,0 +1,14 @@
+[project]
+name = "youth4work-mcp"
+version = "2.7.2"
+description = "Indian jobs via your AI: profile, apply, skill tests. Employers post jobs."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://mcp.youth4work.com/"
+MCP = "https://mcp.youth4work.com/mcp"
+
+[project.scripts]
+youth4work-mcp = "youth4work_mcp:main"

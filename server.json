@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.youth4work/mcp",
+  "title": "Youth4work",
+  "description": "Indian jobs via your AI: profile, apply, skill tests. Employers post jobs.",
+  "version": "2.7.2",
+  "websiteUrl": "https://mcp.youth4work.com/",
+  "repository": {
+    "url": "https://github.com/rchtjn-ec/youth4work-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.youth4work.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://mcp.youth4work.com/icon-512.png",
+      "mimeType": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@rchtjn-ec/youth4work-mcp",
+  "version": "2.7.2",
+  "description": "Indian jobs via your AI: profile, apply, skill tests. Employers post jobs.",
+  "type": "module",
+  "bin": {
+    "youth4work-mcp": "./bin.js"
+  },
+  "files": ["bin.js", "README.md", "server.json", ".mcp.json"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rchtjn-ec/youth4work-mcp.git"
+  },
+  "homepage": "https://mcp.youth4work.com/"
+}
